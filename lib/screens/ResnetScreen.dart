@@ -13,7 +13,7 @@ import 'package:image/image.dart' as img;
 import 'package:rflutter_alert/rflutter_alert.dart';
 
 class ResnetScreen extends StatefulWidget {
-  static String routeName = 'ResnetScreen';
+  static String routeName = 'Flowers-Pedro';
 
   @override
   _ResnetScreenState createState() => _ResnetScreenState();
@@ -23,7 +23,7 @@ class _ResnetScreenState extends State<ResnetScreen> {
   File? _image;
   String? _pathImg;
 
-  final url = Uri.parse("https://poner pag de render aca/v1/models/flower:predict"); //
+  final url = Uri.parse("https://flowers-servidor-latest-3mew.onrender.com/v1/models/flowers-model:predict"); //
   final headers = {"Content-Type": "application/json;charset=UTF-8"};
 
   @override
@@ -191,7 +191,7 @@ class _ResnetScreenState extends State<ResnetScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'Resnet',
+                        'Flowers-Pedro',
                         style: Theme.of(context).textTheme.bodyLarge,
                       ),
                       sizedBox,
